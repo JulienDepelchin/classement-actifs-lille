@@ -442,3 +442,43 @@ poll_utc,categorie,libelle,zone_axe,type,sens,temps_live_min,temps_libre_min,ret
 2026-12-18T15:00:42Z,troncon,Approche A1 (Fretin-Ronchin),A1 vers Lille,troncon,vers_lille,17.9,14.7,3.2,12.0
 2026-12-18T15:00:42Z,troncon,Croix - Wasquehal,A22 vers Lille,troncon,vers_lille,14.2,11.3,2.8,7.2
 2026-12-18T15:00:42Z,troncon,Haubourdin - Loos,RN41 vers Lille,troncon,vers_lille,21.6,17.6,4.1,7.1
+2026-12-18T15:30:53Z,point,Douai,Douaisis,autoroute A1,vers_lille,38.5,30.6,8.0,41.4
+2026-12-18T15:30:53Z,point,Douai,Douaisis,autoroute A1,depuis_lille,46.5,27.9,18.6,40.9
+2026-12-18T15:30:53Z,point,Lens,Gohelle,autoroute A21 / A1,vers_lille,37.0,31.0,6.1,41.5
+2026-12-18T15:30:53Z,point,Lens,Gohelle,autoroute A21 / A1,depuis_lille,48.2,27.8,20.5,39.3
+2026-12-18T15:30:53Z,point,Arras,Artois,autoroute A1,vers_lille,48.0,38.8,9.2,54.0
+2026-12-18T15:30:53Z,point,Béthune,Béthunois,autoroute A26 / A25,vers_lille,53.9,42.2,11.6,43.3
+2026-12-18T15:30:53Z,point,Dunkerque,Flandre maritime,autoroute A25,vers_lille,59.8,51.5,8.3,80.6
+2026-12-18T15:30:53Z,point,Dunkerque,Flandre maritime,autoroute A25,depuis_lille,61.0,49.0,12.0,80.4
+2026-12-18T15:30:53Z,point,Hazebrouck,Flandre intérieure,autoroute A25,vers_lille,41.4,34.0,7.5,46.8
+2026-12-18T15:30:53Z,point,Hazebrouck,Flandre intérieure,autoroute A25,depuis_lille,45.3,32.5,12.8,46.9
+2026-12-18T15:30:53Z,point,La Bassée,Weppes,autoroute RN41,vers_lille,33.1,25.1,8.0,28.1
+2026-12-18T15:30:53Z,point,Valenciennes,Valenciennois,autoroute A23,vers_lille,45.4,33.8,11.6,51.3
+2026-12-18T15:30:53Z,point,Valenciennes,Valenciennois,autoroute A23,depuis_lille,41.0,31.2,9.8,50.3
+2026-12-18T15:30:53Z,point,Tourcoing,Ferrain,autoroute A22,vers_lille,28.6,23.3,5.4,13.9
+2026-12-18T15:30:53Z,point,Tourcoing,Ferrain,autoroute A22,depuis_lille,26.6,17.3,9.3,13.6
+2026-12-18T15:30:53Z,point,Orchies,Pévèle,autoroute A23 / A27,vers_lille,28.4,19.5,8.9,25.7
+2026-12-18T15:30:53Z,point,Maubeuge,Avesnois,autoroute A2 / A23,vers_lille,68.3,55.5,12.8,87.2
+2026-12-18T15:30:53Z,point,Cambrai,Cambrésis,autoroute A2 / A23,vers_lille,58.7,50.5,8.2,80.3
+2026-12-18T15:30:53Z,point,Wavrin,Weppes,départementale,vers_lille,26.1,19.4,6.7,19.3
+2026-12-18T15:30:53Z,point,Wavrin,Weppes,départementale,depuis_lille,26.5,17.3,9.2,18.6
+2026-12-18T15:30:53Z,point,Sainghin-en-Weppes,Weppes,départementale,vers_lille,31.1,24.1,7.0,22.6
+2026-12-18T15:30:53Z,point,Herlies,Weppes,départementale,vers_lille,28.1,21.4,6.8,23.2
+2026-12-18T15:30:53Z,point,Fromelles,Weppes,départementale,vers_lille,29.8,22.8,7.0,22.1
+2026-12-18T15:30:53Z,point,Templeuve-en-Pévèle,Pévèle,départementale,vers_lille,26.5,22.4,4.1,17.0
+2026-12-18T15:30:53Z,point,Templeuve-en-Pévèle,Pévèle,départementale,depuis_lille,28.0,19.8,8.2,20.1
+2026-12-18T15:30:53Z,point,Cappelle-en-Pévèle,Pévèle,départementale,vers_lille,30.9,26.7,4.2,22.7
+2026-12-18T15:30:53Z,point,Cysoing,Pévèle,départementale,vers_lille,31.0,22.0,8.9,17.4
+2026-12-18T15:30:53Z,point,Bourghelles,Pévèle,départementale,vers_lille,34.0,25.0,9.0,18.7
+2026-12-18T15:30:53Z,point,Péronne-en-Mélantois,Mélantois,départementale,vers_lille,24.9,21.5,3.5,16.1
+2026-12-18T15:30:53Z,point,Bouvines,Mélantois,départementale,vers_lille,26.4,17.8,8.6,13.9
+2026-12-18T15:30:53Z,point,Pérenchies,rocade NO / M652,départementale,vers_lille,26.5,21.9,4.6,13.3
+2026-12-18T15:30:53Z,point,Pérenchies,rocade NO / M652,départementale,depuis_lille,24.2,19.1,5.0,13.2
+2026-12-18T15:30:53Z,point,Prémesques,rocade NO / M652,départementale,vers_lille,27.6,19.9,7.7,18.3
+2026-12-18T15:30:53Z,point,Neuville-en-Ferrain,Ferrain,départementale,vers_lille,33.0,18.8,14.2,18.2
+2026-12-18T15:30:53Z,point,Sailly-sur-la-Lys,Lys,départementale,vers_lille,32.2,25.6,6.6,28.7
+2026-12-18T15:30:53Z,troncon,Échangeur d'Englos,A25 vers Lille,troncon,vers_lille,11.1,9.6,1.4,8.0
+2026-12-18T15:30:53Z,troncon,Rocade ouest (Lomme),M652 vers Lille,troncon,vers_lille,17.8,12.9,4.9,6.0
+2026-12-18T15:30:53Z,troncon,Approche A1 (Fretin-Ronchin),A1 vers Lille,troncon,vers_lille,19.3,16.2,3.1,10.9
+2026-12-18T15:30:53Z,troncon,Croix - Wasquehal,A22 vers Lille,troncon,vers_lille,17.0,13.3,3.7,7.8
+2026-12-18T15:30:53Z,troncon,Haubourdin - Loos,RN41 vers Lille,troncon,vers_lille,22.1,17.6,4.5,7.1
