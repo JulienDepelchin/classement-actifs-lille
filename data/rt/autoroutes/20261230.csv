@@ -336,3 +336,29 @@ poll_utc,categorie,libelle,zone_axe,type,sens,temps_live_min,temps_libre_min,ret
 2026-12-30T13:00:52Z,point,Prémesques,rocade NO / M652,départementale,vers_lille,21.8,20.0,1.8,18.3
 2026-12-30T13:00:52Z,point,Neuville-en-Ferrain,Ferrain,départementale,vers_lille,18.1,16.2,1.9,18.2
 2026-12-30T13:00:52Z,point,Sailly-sur-la-Lys,Lys,départementale,vers_lille,27.4,25.6,1.8,28.7
+2026-12-30T14:00:55Z,point,Douai,Douaisis,autoroute A1,vers_lille,42.2,37.0,5.2,40.4
+2026-12-30T14:00:55Z,point,Lens,Gohelle,autoroute A21 / A1,vers_lille,34.7,32.5,2.2,39.9
+2026-12-30T14:00:55Z,point,Arras,Artois,autoroute A1,vers_lille,51.1,47.5,3.6,59.9
+2026-12-30T14:00:55Z,point,Béthune,Béthunois,autoroute A26 / A25,vers_lille,46.2,41.6,4.7,44.5
+2026-12-30T14:00:55Z,point,Dunkerque,Flandre maritime,autoroute A25,vers_lille,54.6,51.5,3.0,80.6
+2026-12-30T14:00:55Z,point,Hazebrouck,Flandre intérieure,autoroute A25,vers_lille,36.1,34.0,2.1,46.8
+2026-12-30T14:00:55Z,point,La Bassée,Weppes,autoroute RN41,vers_lille,26.8,25.2,1.6,28.1
+2026-12-30T14:00:55Z,point,Valenciennes,Valenciennois,autoroute A23,vers_lille,38.1,33.8,4.4,51.3
+2026-12-30T14:00:55Z,point,Tourcoing,Ferrain,autoroute A22,vers_lille,23.9,20.0,3.9,15.5
+2026-12-30T14:00:55Z,point,Orchies,Pévèle,autoroute A23 / A27,vers_lille,23.5,19.5,4.1,25.7
+2026-12-30T14:00:55Z,point,Maubeuge,Avesnois,autoroute A2 / A23,vers_lille,70.4,55.5,14.9,87.2
+2026-12-30T14:00:55Z,point,Cambrai,Cambrésis,autoroute A2 / A23,vers_lille,64.0,57.2,6.8,76.7
+2026-12-30T14:00:55Z,point,Wavrin,Weppes,départementale,vers_lille,22.8,21.1,1.7,21.0
+2026-12-30T14:00:55Z,point,Sainghin-en-Weppes,Weppes,départementale,vers_lille,25.5,24.1,1.4,22.6
+2026-12-30T14:00:55Z,point,Herlies,Weppes,départementale,vers_lille,23.6,21.4,2.2,23.2
+2026-12-30T14:00:55Z,point,Fromelles,Weppes,départementale,vers_lille,24.5,22.9,1.6,22.1
+2026-12-30T14:00:55Z,point,Templeuve-en-Pévèle,Pévèle,départementale,vers_lille,25.5,21.9,3.6,20.5
+2026-12-30T14:00:55Z,point,Cappelle-en-Pévèle,Pévèle,départementale,vers_lille,25.5,22.4,3.2,30.6
+2026-12-30T14:00:55Z,point,Cysoing,Pévèle,départementale,vers_lille,25.6,21.2,4.4,16.1
+2026-12-30T14:00:55Z,point,Bourghelles,Pévèle,départementale,vers_lille,26.1,23.1,3.0,23.3
+2026-12-30T14:00:55Z,point,Péronne-en-Mélantois,Mélantois,départementale,vers_lille,23.5,19.3,4.2,14.7
+2026-12-30T14:00:55Z,point,Bouvines,Mélantois,départementale,vers_lille,23.3,19.5,3.8,15.6
+2026-12-30T14:00:55Z,point,Pérenchies,rocade NO / M652,départementale,vers_lille,23.3,20.4,2.9,12.8
+2026-12-30T14:00:55Z,point,Prémesques,rocade NO / M652,départementale,vers_lille,23.5,21.6,1.8,20.0
+2026-12-30T14:00:55Z,point,Neuville-en-Ferrain,Ferrain,départementale,vers_lille,25.2,16.2,9.0,18.2
+2026-12-30T14:00:55Z,point,Sailly-sur-la-Lys,Lys,départementale,vers_lille,27.4,25.6,1.8,28.7
